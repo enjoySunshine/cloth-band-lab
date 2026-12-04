@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1160" height="760" viewBox="0 0 1160 760"
+     role="img" aria-labelledby="svg-title svg-desc"
+     text-rendering="geometricPrecision" shape-rendering="geometricPrecision">
+  <title id="svg-title">Cloth band between two piecewise-linear edges</title>
+  <desc id="svg-desc">Four columns at x=0, 10, 20, 30. Hollow circles mark the upper edge and hollow squares mark the lower edge. The filled cloth lies only between the edges and has area 195.0000. The thickness at x=20 is 3.0000.</desc>
+
+  <style>
+    text {
+      font-family: "DejaVu Sans", "Liberation Sans", Arial, Helvetica, sans-serif;
+    }
+    .background { fill: #ffffff; }
+    .axis { stroke: #94a3b8; stroke-width: 1.6; fill: none; }
+    .axis-tick { stroke: #64748b; stroke-width: 1.8; }
+    .tick-label { font-size: 18px; fill: #475569; }
+    .x-label { font-size: 21px; font-weight: 600; fill: #334155; }
+    .axis-title { font-size: 22px; font-style: italic; fill: #334155; }
+    .ground { stroke: #111827; stroke-width: 3; stroke-linecap: square; }
+    .cloth {
+      fill: #8ecae6;
+      fill-opacity: 0.90;
+      stroke: #123c69;
+      stroke-width: 2.6;
+      stroke-linejoin: round;
+    }
+    .edge {
+      fill: none;
+      stroke: #123c69;
+      stroke-width: 3.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .marker { fill: #ffffff; stroke: #111827; stroke-width: 2.6; }
+    .area-label {
+      font-size: 44px;
+      font-weight: 700;
+      fill: #0b2e4f;
+      text-anchor: middle;
+      dominant-baseline: central;
+      letter-spacing: 0.5px;
+    }
+    .dimension { stroke: #c2410c; stroke-width: 2.3; fill: none; }
+    .dimension-guide { stroke: #c2410c; stroke-width: 1.7; fill: none; }
+    .thickness-label {
+      font-size: 28px;
+      font-weight: 700;
+      fill: #9a3412;
+      stroke: #ffffff;
+      stroke-width: 6;
+      paint-order: stroke;
+      stroke-linejoin: round;
+      dominant-baseline: central;
+    }
+  </style>
+
+  <rect class="background" x="0" y="0" width="1160" height="760"/>
+
+  <!-- Coordinate axes: the horizontal ground is y=0 and the vertical scale is x=0. -->
+  <line class="axis" x1="160.00" y1="640.00"
+        x2="160.00" y2="298"/>
+  <polygon points="160.00,282 153.00,298 167.00,298"
+           fill="#64748b"/>
+    <text class="tick-label" x="144" y="640.00" text-anchor="end" dominant-baseline="middle">0</text>
+  <text class="tick-label" x="144" y="584.00" text-anchor="end" dominant-baseline="middle">2</text>
+  <text class="tick-label" x="144" y="528.00" text-anchor="end" dominant-baseline="middle">4</text>
+  <text class="tick-label" x="144" y="472.00" text-anchor="end" dominant-baseline="middle">6</text>
+  <text class="tick-label" x="144" y="416.00" text-anchor="end" dominant-baseline="middle">8</text>
+  <text class="tick-label" x="144" y="360.00" text-anchor="end" dominant-baseline="middle">10</text>
+  <text class="tick-label" x="144" y="304.00" text-anchor="end" dominant-baseline="middle">12</text>
+    <line class="axis-tick" x1="160.00" y1="640.00" x2="160.00" y2="648.00"/>
+  <text class="x-label" x="160.00" y="676" text-anchor="middle">0</text>
+  <line class="axis-tick" x1="440.00" y1="640.00" x2="440.00" y2="648.00"/>
+  <text class="x-label" x="440.00" y="676" text-anchor="middle">10</text>
+  <line class="axis-tick" x1="720.00" y1="640.00" x2="720.00" y2="648.00"/>
+  <text class="x-label" x="720.00" y="676" text-anchor="middle">20</text>
+  <line class="axis-tick" x1="1000.00" y1="640.00" x2="1000.00" y2="648.00"/>
+  <text class="x-label" x="1000.00" y="676" text-anchor="middle">30</text>
+  <text class="axis-title" x="145" y="268" text-anchor="end">y</text>
+  <text class="axis-title" x="1064" y="648" text-anchor="start">x</text>
+
+  <!-- Cloth only between the upper and lower piecewise-linear boundaries. -->
+  <path class="cloth" d="M 160.00 416.00 L 440.00 304.00 L 720.00 444.00 L 1000.00 360.00 L 1000.00 612.00 L 720.00 528.00 L 440.00 556.00 L 160.00 584.00 Z"/>
+  <path class="edge" d="M 160.00 416.00 L 440.00 304.00 L 720.00 444.00 L 1000.00 360.00"/>
+  <path class="edge" d="M 160.00 584.00 L 440.00 556.00 L 720.00 528.00 L 1000.00 612.00"/>
+
+  <!-- Ground line at ordinate zero; the region below the lower edge is unfilled. -->
+  <line class="ground" x1="160.00" y1="640.00" x2="1050" y2="640.00"/>
+
+  <!-- Explicit thickness annotation at the narrow x=20 column. -->
+  <line class="dimension-guide" x1="728.00" y1="444.00"
+        x2="752.00" y2="444.00"/>
+  <line class="dimension-guide" x1="727.00" y1="528.00"
+        x2="752.00" y2="528.00"/>
+  <line class="dimension" x1="752.00" y1="458.00"
+        x2="752.00" y2="514.00"/>
+  <polygon points="752.00,444.00 744.00,458.00 760.00,458.00"
+           fill="#c2410c"/>
+  <polygon points="752.00,528.00 744.00,514.00 760.00,514.00"
+           fill="#c2410c"/>
+  <text class="thickness-label" x="770.00" y="486.00">3.0000</text>
+
+  <!-- Required point markers: circles on upper edge, squares on lower edge. -->
+    <circle class="marker" cx="160.00" cy="416.00" r="8"/>
+  <circle class="marker" cx="440.00" cy="304.00" r="8"/>
+  <circle class="marker" cx="720.00" cy="444.00" r="8"/>
+  <circle class="marker" cx="1000.00" cy="360.00" r="8"/>
+    <rect class="marker" x="153.00" y="577.00" width="14" height="14"/>
+  <rect class="marker" x="433.00" y="549.00" width="14" height="14"/>
+  <rect class="marker" x="713.00" y="521.00" width="14" height="14"/>
+  <rect class="marker" x="993.00" y="605.00" width="14" height="14"/>
+
+  <!-- Required cloth-area annotation, centered in the band. -->
+  <text class="area-label" x="580.00" y="458.00">195.0000</text>
+</svg>
